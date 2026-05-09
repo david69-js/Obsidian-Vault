@@ -11,14 +11,10 @@
             "id": "cd0e7e38b57a9b90",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "03 - Knowledge/DevOps/Git Flow Workflow.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Git Flow Workflow"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -183,8 +179,47 @@
       "bases:Create new base": false
     }
   },
-  "active": "cd0e7e38b57a9b90",
+  "floating": {
+    "id": "860ed3a8e5d2b71b",
+    "type": "floating",
+    "children": [
+      {
+        "id": "48785a592d7e1e4d",
+        "type": "window",
+        "children": [
+          {
+            "id": "53649c5eed8325e6",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "877da0c5f57b87b6",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "New tab"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 448,
+        "y": 84,
+        "width": 1024,
+        "height": 800,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "877da0c5f57b87b6",
   "lastOpenFiles": [
+    "01 - Projects/CityFix-Backend.md",
+    "03 - Knowledge/Backend/CityFix - Workers Module.md",
+    "03 - Knowledge/Backend",
+    "03 - Knowledge/DevOps/Git Flow Workflow.md",
     "01 - Projects/Parks-Project-Theme.md",
     "Untitled.base",
     "01 - Projects/PARKS-PROJECT.md",
@@ -197,7 +232,6 @@
     "01 - Projects/shopify-theme.md",
     "2026-05-08.md",
     "Untitled 2.canvas",
-    "03 - Knowledge/DevOps/Git Flow Workflow.md",
     "01 - Projects/_Index.md",
     "03 - Knowledge/_Index.md",
     "03 - Knowledge/DevOps",
@@ -206,7 +240,6 @@
     "Templates 2.md",
     "Templates.md",
     "03 - Knowledge/Shopify/Shopify Functions GraphQL.md",
-    "01 - Projects/CityFix-Backend.md",
     "01 - Projects/Hogar-de-Ansianos-Backend.md",
     "Home.md",
     "07 - Meta/Templates/Project.md",
@@ -214,7 +247,6 @@
     "03 - Knowledge/Shopify",
     "03 - Knowledge",
     "03 - Knowledge/Backend/_Index.md",
-    "03 - Knowledge/Backend/CityFix - Workers Module.md",
     "03 - Knowledge/Backend/CityFix API - Payloads.md",
     "03 - Knowledge/Web/JS Patterns/_Index.md",
     "Untitled 1.base"

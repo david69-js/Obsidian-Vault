@@ -15,4 +15,4 @@
 - [[01 - Projects/Parks-Project-Theme|Parks Project Theme]] — Massive theme with 161 sections, Neptune framework, 33 PDP variants
 - `shopify-theme/scripts/` — Reusable JS patterns
 
-[[03 - Knowledge/_Index|← Knowledge]]
+[[03 - Knowledge/_MOC|← Knowledge Map]]
